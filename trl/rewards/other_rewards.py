@@ -98,8 +98,7 @@ def get_soft_overlong_punishment(max_completion_len: int, soft_punish_cache: int
         max_completion_len (`int`):
             Maximum length of the completion,  \( L_{\max} \).
         soft_punish_cache (`int`):
-            Minimum length of the completion,  \( L_{\text{cache}} \). If set to `0`, no minimum length is applied.
-
+            Width of the soft penalty interval in tokens, \( L_{\text{cache}} \).If set to `0`, only completions exceeding `max_completion_len` are penalized.
     Example:
     ```python
     >>> from trl.rewards import get_soft_overlong_punishment
